@@ -30,9 +30,9 @@ export GITHUB_TOKEN="your-github-token"
 Open `projects.txt` and add one repo name per line:
 
 ```
-ios-app
-android-app
-# web-frontend
+frontend
+backend
+# iOS
 ```
 
 Lines starting with `#` are ignored.
