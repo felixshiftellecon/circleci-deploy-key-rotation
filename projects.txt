@@ -1,0 +1,5 @@
+# CircleCI Projects: Deploy Key Rotation
+# One repo name per line. Lines starting with # are ignored.
+
+# example-repo
+# another-repo
